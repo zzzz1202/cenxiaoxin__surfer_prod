@@ -18,6 +18,9 @@ $schema: Dialog
        代码: print(1)
     - Sandbox:
         code: print(2)
+    - 单选:
+        选项:
+          - a
 
     - 发言:
         谁: 亮亮
