@@ -1,0 +1,72 @@
+$schema: Dialog
+
+对话:
+  标题: 对话标题
+     
+  人物列表:
+    - 姓名: 亮亮
+      地址: https://static-legacy.dingtalk.com/media/lADPBE1XYL7ITsDNA-jNA-g_1000_1000.jpg
+
+    - 姓名: 谢宇恒
+      方向: right
+      地址: https://static-legacy.dingtalk.com/media/lADPBE1XY55CbufNA-jNA90_989_1000.jpg
+
+  内容:
+    
+    - 发言:
+        谁: 亮亮
+        说:
+        - 这是一个 **问卷** 示例
+
+    
+    - Survey:
+        type: radio
+        title: 你的选择是什么?
+        options:
+          - 第一项
+          - 第二项
+          - 第三项
+        answer:
+          - 第一项
+
+    - 问卷:
+        类型: 单选
+        标题: 请对以下作出选择1
+        选项:
+          - 第一项A
+          - 第二项B
+          - 第三项C
+ 
+    - 问卷:
+        类型: 单选
+        标题: 请对以下作出选择2
+        选项:
+          - 第一项A
+          - 第二项B
+          - 第三项C
+        解析: |
+          以上答案没有对错之分
+
+    - 问卷:
+        类型: 多选
+        标题: 你最喜欢的明星是谁？
+        选项:
+        - A. 刘德华
+        - B. 张学友
+        - C. 周杰伦
+        - D. 哦
+        答案:
+        - A. 刘德华
+        解析: |
+          这道题的正确答案是 刘德华
+          
+          
+          
+          
+
+    - Utterance:
+        name: 亮亮
+        messages:
+          - 问卷结束!!!
+
+    - CourseFinished:
