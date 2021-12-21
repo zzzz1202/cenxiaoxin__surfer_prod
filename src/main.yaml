@@ -14,6 +14,11 @@ $schema: Dialog
       地址: https://static-legacy.dingtalk.com/media/lADPBE1XY55CbufNA-jNA90_989_1000.jpg
 
   内容:
+    - Sandbox: 
+       代码: print(1)
+    - Sandbox:
+        code: print(2)
+
     - 发言:
         谁: 亮亮
         说:
