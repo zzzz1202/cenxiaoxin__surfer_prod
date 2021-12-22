@@ -18,6 +18,48 @@ $schema: Dialog
         谁: 亮亮
         说:
           - 今天是冬至
+    - 沙盒: 
+        code: | 
+          import base64
+          import requests
+
+
+          def read_base64(path):
+              with open(path, 'rb') as f:
+                  return base64.b64encode(f.read())
+
+
+          def merge_face(path1, path2, target_path):
+
+              url = 'https://api-cn.faceplusplus.com/imagepp/v1/mergeface'
+              data = {
+                  "api_key": "abYxlAFFj2XeFe4873LNIfOySJpsfIto",
+                  "api_secret": "RNn01pcpRNB6H5qS92_WCugHx6A6d2OI",
+                  "template_base64": read_base64(path1),
+                  "merge_base64": read_base64(path2),
+                  "merge_rate": 100
+              }
+
+              res = requests.post(url, data=data)
+              img = base64.b64decode(res.json()['result'])
+
+              with open(target_path, 'wb') as f:
+                  f.write(img)
+
+
+          if __name__ == '__main__':
+              image_1 = "雷神.jpeg"
+              image_2 = "徐锦江.jpeg"
+              target = "合成效果图.png"
+              
+              merge_face(image_1, image_2, target)
+        预置文件:  
+          - 链接: https://res.pandateacher.com/X1Z73GQR1639382322868.jpeg
+            文件名: 雷神.jpeg
+          - 链接: https://res.pandateacher.com/FHWYTFE21639382305461.jpeg
+            文件名: 徐锦江.jpeg
+        案例: AI换脸3
+        刷新目录: 是
     - Sandbox: 
        代码: print(1)
     - Sandbox:
