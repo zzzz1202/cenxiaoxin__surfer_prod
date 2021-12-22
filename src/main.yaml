@@ -58,7 +58,7 @@ $schema: Dialog
             文件名: 雷神.jpeg
           - 链接: https://res.pandateacher.com/FHWYTFE21639382305461.jpeg
             文件名: 徐锦江.jpeg
-        案例: AI换脸3
+        案例: AI换脸8
         刷新目录: 是
     - 沙盒: 
         code: | 
@@ -100,8 +100,7 @@ $schema: Dialog
             文件名: 雷神.jpeg
           - 链接: https://res.pandateacher.com/FHWYTFE21639382305461.jpeg
             文件名: 徐锦江.jpeg
-        案例: AI换脸3
-        刷新目录: 是
+        案例: AI换脸9
     - Sandbox: 
        代码: print(1)
     - Sandbox:
