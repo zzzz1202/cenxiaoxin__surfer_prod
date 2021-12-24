@@ -1,7 +1,7 @@
 {
   "name": "surfer_prod",
-  "description": "222",
-  "version": "0.0.1",
+  "description": "test sandbox",
+  "version": "0.0.2",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://surfer.cleword.cn/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/68720349/0j9sH459obTuD0xNrptHd.webp.jpg"
+  "cover": "https://static.cleword.cn/uploads/68720349/A2X8rdnv_9vFaWME0DkEh.webp.png"
 }
