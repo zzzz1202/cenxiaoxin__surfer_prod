@@ -1,7 +1,7 @@
 {
   "name": "surfer_prod",
   "description": "test sandbox",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "main": "main",
   "input": "src",
   "output": "out",
