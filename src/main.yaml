@@ -18,6 +18,12 @@ $schema: Dialog
         谁: 亮亮
         说:
           - 今天是冬至
+    - Sandbox:
+        code: print(1)
+        case: test
+    - Sandbox:
+        code: print(2)
+        case: test
     - Sandbox: 
        代码: print(1)
     - Sandbox:
