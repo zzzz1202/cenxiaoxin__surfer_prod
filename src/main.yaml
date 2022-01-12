@@ -18,6 +18,10 @@ $schema: Dialog
         谁: 亮亮
         说:
           - 今天是冬至
+    - Sandbox: 
+       代码: print(1)
+    - Sandbox:
+        code: print(2)
     - 沙盒: 
         code: | 
           import base64
@@ -103,10 +107,7 @@ $schema: Dialog
           - 链接: https://res.pandateacher.com/FHWYTFE21639382305461.jpeg
             文件名: 徐锦江.jpeg
         案例: AI换脸9
-    - Sandbox: 
-       代码: print(1)
-    - Sandbox:
-        code: print(2)
+
     - 单选:
         选项:
           - a
