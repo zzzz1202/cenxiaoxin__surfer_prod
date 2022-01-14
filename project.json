@@ -1,9 +1,7 @@
-
-
 {
   "name": "surfer_test",
   "description": "111",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "main": "main",
   "input": "src",
   "output": "out",
