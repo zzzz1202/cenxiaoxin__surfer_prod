@@ -21,9 +21,6 @@ $schema: Dialog
     - Sandbox:
         code: print(1)
         case: test
-    - Sandbox:
-        code: print(2)
-        case: test
  
 
     - 发言:
