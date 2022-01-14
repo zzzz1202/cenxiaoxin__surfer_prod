@@ -1,16 +1,17 @@
+
 {
   "name": "surfer_prod",
-  "description": "111",
-  "version": "0.0.14",
+  "description": "test sandbox",
+  "version": "0.0.8",
   "main": "main",
   "input": "src",
   "output": "out",
   "schema": {
-    "url": "https://test.cleword.cn/modelling/surfer/schema"
+    "url": "https://surfer-modelling.cleword.cn/schema"
   },
   "system": {
-    "name": "Surfer/test",
-    "url": "https://surfer.cleword.cn/#/system"
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/c104213d/4-ffVYkzPO54niytvdK0n.webp.jpg"
+  "cover": "https://static.cleword.cn/uploads/68720349/A2X8rdnv_9vFaWME0DkEh.webp.png"
 }
